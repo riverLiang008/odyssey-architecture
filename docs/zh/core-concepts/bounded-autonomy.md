@@ -14,6 +14,12 @@ Odyssey 不把两者看成只能二选一的产品形态。
 
 Odyssey 将这个问题称为 Thinking Ownership，并把由此形成的设计原则称为**有边界的自主性（Bounded Autonomy）**。
 
+## 观看讲解视频
+
+<iframe src="https://www.youtube-nocookie.com/embed/xPfH8Om2IaU" title="谁来做决定？ — Why 002" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="width: 100%; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[在 YouTube 上观看《Who Owns the Decision?》（Why 002）](https://youtu.be/xPfH8Om2IaU)
+
 ## 自主性不是一个全局开关
 
 一个系统被称为“Agentic”，并不意味着其中所有决定都应该由 Agent 作出。

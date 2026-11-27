@@ -14,6 +14,12 @@ Instead, it asks: **which decisions should humans determine in advance, which ar
 
 Odyssey calls this question Thinking Ownership, and the resulting design principle **Bounded Autonomy**.
 
+## Watch the Walkthrough
+
+<iframe src="https://www.youtube-nocookie.com/embed/xPfH8Om2IaU" title="Who Owns the Decision? — Why 002" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="width: 100%; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Watch Who Owns the Decision? (Why 002) on YouTube](https://youtu.be/xPfH8Om2IaU)
+
 ## Autonomy Is Not a Global Switch
 
 Calling a system “agentic” does not mean that every decision within it should be made by an Agent.
