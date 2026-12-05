@@ -16,6 +16,12 @@ figma: https://www.figma.com/design/P3EF9io2DhyhwkNYBVqB5Z/Odyssey-Design?node-i
 
 下文以基础的“检索再生成”流程作为比较基线。RAG 系统也可以包含图谱、持久化资产、权限与维护流程。Odyssey 的区别在于为这些问题提供明确的产品模型，而不是声称 RAG 无法支持它们。
 
+## 观看讲解视频
+
+<iframe src="https://www.youtube-nocookie.com/embed/QT5yb8pPj_w" title="为什么 Knowledge Space 不只是 RAG — Why 003" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="width: 100%; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[在 YouTube 上观看 Why 003](https://youtu.be/QT5yb8pPj_w)
+
 ## RAG 解决进入上下文的问题
 
 RAG 最直接地回答：面对当前问题，哪些内容值得进入模型上下文？

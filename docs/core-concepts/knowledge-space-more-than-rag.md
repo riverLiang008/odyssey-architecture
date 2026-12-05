@@ -16,6 +16,12 @@ Odyssey therefore does not treat Knowledge Space as one retrieval parameter insi
 
 The comparison below uses a basic retrieve-and-generate pipeline as its baseline. RAG systems can also include graphs, persistent assets, permissions, and maintenance processes. Odyssey's distinction is the explicit product model it gives those concerns, not a claim that RAG cannot support them.
 
+## Watch the Walkthrough
+
+<iframe src="https://www.youtube-nocookie.com/embed/QT5yb8pPj_w" title="Why Knowledge Space Is More Than RAG — Why 003" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="width: 100%; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Watch Why 003 on YouTube](https://youtu.be/QT5yb8pPj_w)
+
 ## RAG Solves What Enters the Context
 
 RAG most directly answers: which content should enter the model context for the current question?
